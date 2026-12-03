@@ -1,0 +1,9 @@
+tensorflow
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+imagehash
+opencv-python-headless
+kagglehub
